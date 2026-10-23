@@ -5,7 +5,7 @@ Github Copilot and ChatGPT are used on daily basis for quick development. <br >
 Looks like I would be only a reviewer anytime soon for generated AI code 😉 <br >
 <br>
 🚀 Experience Snapshot<br>
-15+ years of professional experience building, scaling, and maintaining web applications.<br>
+16+ years of professional experience building, scaling, and maintaining web applications.<br>
 Expert in AI Integrations, Laravel, PHP, Vue.js, React, Node.js, and modern backend systems.<br>
 Specialized in SPA, PWA, REST APIs, system architecture, and performance optimization.<br>
 Strong advocate of clean code, scalability, security, and maintainability.<br>

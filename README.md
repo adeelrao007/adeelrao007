@@ -59,7 +59,7 @@ AI accelerates development; engineering judgment, architecture, testing, and cod
 
 - **Portfolio:** https://adeelahmadrao.info/
 - **GitHub:** https://github.com/adeelrao007
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** https://www.linkedin.com/in/adeel-ahmad-rao
 
 ---
 
